@@ -1,0 +1,32 @@
+/* JKK brand theme for Filament Admin */
+
+:root {
+  /* Primary (Red) */
+  --primary-50:  255 242 241;
+  --primary-100: 254 224 221;
+  --primary-200: 252 194 186;
+  --primary-300: 245 150 137;
+  --primary-400: 230 99  83;
+  --primary-500: 168 57  45;  /* #A8392D */
+  --primary-600: 137 46  36;  /* #892E24 */
+  --primary-700: 110 37  29;
+  --primary-800: 84  28  22;
+  --primary-900: 60  20  16;
+
+  /* Optional: warm UI neutrals you can use in custom components */
+  --jkk-gold: 190 134 47;     /* #BE862F */
+  --jkk-charcoal: 63 62 61;   /* #3F3E3D */
+}
+
+/* Optional: Make cards feel more premium */
+.fi-section,
+.fi-ta-ctn,
+.fi-fo-section {
+  border-radius: 16px;
+}
+
+/* Optional: Subtle shadow polish */
+.fi-section,
+.fi-ta-ctn {
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.06);
+}
